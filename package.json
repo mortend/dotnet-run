@@ -4,10 +4,10 @@
   "description": "Run .NET programs easily on all platforms",
   "dependencies": {
     "readline-sync": "^1.4.10",
-    "which": "^2.0.2"
+    "which": "^3.0.1"
   },
   "devDependencies": {
-    "typescript": "^5.0.2"
+    "typescript": "^5.9.3"
   },
   "scripts": {
     "install": "node install.js",
