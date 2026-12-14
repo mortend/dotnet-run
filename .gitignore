@@ -1,2 +1,4 @@
 *.tgz
 node_modules/
+test/net10.0/bin
+test/net10.0/obj
