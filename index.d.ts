@@ -3,10 +3,10 @@ declare function run(filename: string | undefined, args?: string[]): Promise<num
 
 /** Sub functions */
 declare namespace run {
-    /** Get a full path to the 'dotnet' command, or undefined if not found */
+    /** Get a full path to a 'dotnet' command with the .NET 10 runtime, or undefined */
     function getDotNetPath(): string | undefined
 
-    /** Run the dotnet install script */
+    /** Install the .NET 10 runtime with the dotnet install script */
     function installDotNet(): Promise<number>
 }
 
